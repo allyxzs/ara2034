@@ -1,0 +1,40 @@
+{
+  "items": [
+    {
+      "name": "North feeder",
+      "demand": 42.0,
+      "capacity": 50.0,
+      "urgency": 4
+    },
+    {
+      "name": "Harbor feeder",
+      "demand": 38.5,
+      "capacity": 40.0,
+      "urgency": 5
+    },
+    {
+      "name": "Campus microgrid",
+      "demand": 12.2,
+      "capacity": 20.0,
+      "urgency": 2
+    },
+    {
+      "name": "Industrial park",
+      "demand": 55.0,
+      "capacity": 60.0,
+      "urgency": 4
+    },
+    {
+      "name": "EV depot",
+      "demand": 9.6,
+      "capacity": 15.0,
+      "urgency": 3
+    },
+    {
+      "name": "Cold storage",
+      "demand": 18.4,
+      "capacity": 22.0,
+      "urgency": 3
+    }
+  ]
+}
